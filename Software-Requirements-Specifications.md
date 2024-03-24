@@ -3,11 +3,11 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 
 # Functional Requirement
 1. The user shall create account.
-2. The user shall manage the profile.
-3. The website records steps, distance, calories burned and other fitness metrics.
-4. The user shall set fitness goals.
-5. The website shall display summaries of user's fitness progress.
-6. The website shall send reminders, achievement notifications and goal updates.
+1. The user shall manage the profile.
+1. The website records steps, distance, calories burned and other fitness metrics.
+1. The user shall set fitness goals.
+1. The website shall display summaries of user's fitness progress.
+1. The website shall send reminders, achievement notifications and goal updates.
 
 # Quality Attributes
 1. The website shall load quickly.
