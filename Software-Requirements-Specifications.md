@@ -11,18 +11,28 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 
 # Quality Attributes
 1. The website shall load quickly.
-2. The website shall secure user login and access control to prevent unauthorized access.
-3. The website shall be accessible 24/7.
-4. The website shall regularly back up user data and have recovery mechanisms.
-5. The website shall provide a pleasant and efficient interaction for users.
+1. The website shall secure user login and access control to prevent unauthorized access.
+1. The website shall be accessible 24/7.
+1. The website shall regularly back up user data and have recovery mechanisms.
+1. The website shall provide a pleasant and efficient interaction for users.
 
 # Constraints
-1. 
+1. Complying with health and data protection regulations, especially regarding personal health information.
+1. Optimizing loading and response times, ensuring reliability, and minimizing downtime.
+1. Prioritizing user-friendly interfaces, responsiveness, and accessibility.
+1. Safeguarding user data privacy, implementing secure authentication, and protecting transactions.
 
 # Actors/Roles
-1. User
-2. Nutritionists
-3. Fitness Experts
+1. User: Individuals who register on the platform to track activities, set goals, and access resources for their fitness journey.
+2. Nutritionists: Professionals providing nutritional guidance through articles, meal plans, and personalized consultations to support users' fitness goals.
+3. Fitness Experts: Experts in exercise science and training, offering tailored workout plans, tips, and motivational content to help users achieve their fitness objectives effectively and safely.
+
+# Assumptions
+1. Expecting users to actively engage with tracking features and social aspects.
+1. Believing users have clear fitness goals and are motivated to achieve them.
+1. Expecting users to be comfortable with technology and have access to compatible devices.
+1. Assuming users will adhere to guidelines for exercise and dietary practices.
+
 
 
 
