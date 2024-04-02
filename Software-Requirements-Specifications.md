@@ -5,6 +5,7 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/914ff4b6-a6bf-4abf-a3f1-56c858461cb7)
 
 # Context
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/baa31729-0c5b-4a32-8508-c62c49065a00)
 
 # Functional Requirement
 1. The user shall create account.
