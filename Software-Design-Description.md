@@ -27,11 +27,11 @@ A fitness tracker is a wearable device or app that monitors physical activity, h
 1. Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. This promotes decoupling and flexibility. For example, instead of directly instantiating a specific database class, the fitness tracker might depend on an abstract repository interface, allowing different database implementations to be used without changing the client code.
 
 # Data Design
+## Entity Relationship Diagram
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/8ac94d4a-3df0-476e-9178-f94bf037da88)
+
 ## Database schema
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/b0745b09-db2b-4d6c-bc24-98cbe5d1f9d8)
-
-## Data flow Diagrams
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/8ac94d4a-3df0-476e-9178-f94bf037da88)
 
 # User Interface Design
 ## Wireframes
