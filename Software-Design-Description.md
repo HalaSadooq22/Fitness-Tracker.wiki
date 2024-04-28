@@ -10,7 +10,7 @@ The scope for designing a fitness tracker website encompasses creating an intuit
 A fitness tracker is a wearable device or app that monitors physical activity, health, and fitness. It tracks steps, calories, workouts, heart rate, and sleep patterns. Users can set and track goals, sync data with smartphones, and receive real-time feedback and insights to improve overall health and fitness.
 
 ## Components
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/67c2073f-47cb-48d5-a6d2-c1d7811270c7)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/9a8d3400-cbbe-4d66-8b25-af9263da4bfc)
 
 ## Interactions
 
