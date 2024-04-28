@@ -27,12 +27,6 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 2. Nutritionists: Professionals providing nutritional guidance through articles, meal plans, and personalized consultations to support users' fitness goals.
 3. Fitness Experts: Experts in exercise science and training, offering tailored workout plans, tips, and motivational content to help users achieve their fitness objectives effectively and safely.
 
-# Assumptions
-1. Expecting users to actively engage with tracking features and social aspects.
-1. Believing users have clear fitness goals and are motivated to achieve them.
-1. Expecting users to be comfortable with technology and have access to compatible devices.
-1. Assuming users will adhere to guidelines for exercise and dietary practices.
-
 # Use Case
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/914ff4b6-a6bf-4abf-a3f1-56c858461cb7)
 
@@ -92,10 +86,14 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 |Postcondition|  Users receive personalized workout plans tailored to their goals, fitness level, preferences, and any relevant medical considerations. These plans may include details such as exercise selection, sets, reps, intensity, duration, and frequency |
 |Description | Offering tailored workout plans on a fitness tracker website involves personalized programs designed by fitness professionals to help users achieve their fitness goals safely and effectively. Users set up profiles, discuss needs, and receive customized plans with varied exercises and progression. Safety and effectiveness are prioritized, with access to instructional content and integration with tracking features. Feedback and adjustments ensure continued progress, fostering engagement and support for users throughout their fitness journey |
 
-
 # Context
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/f971ecf8-bc57-42ef-9b0d-d4acee9e7cb5)
 
+# Assumptions
+1. Expecting users to actively engage with tracking features and social aspects.
+1. Believing users have clear fitness goals and are motivated to achieve them.
+1. Expecting users to be comfortable with technology and have access to compatible devices.
+1. Assuming users will adhere to guidelines for exercise and dietary practices.
 
 
 
