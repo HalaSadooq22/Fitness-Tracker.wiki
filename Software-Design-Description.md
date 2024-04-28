@@ -18,12 +18,9 @@ A fitness tracker is a wearable device or app that monitors physical activity, h
 ## Design Patterns
 1. Observer Pattern: The Observer pattern establishes a one-to-many dependency between objects, allowing multiple observers to be notified of changes in a subject (e.g., fitness data updates). This is useful for real-time updates and notifications to users.
 1. Singleton Pattern: The Singleton pattern ensures that a class has only one instance and provides a global point of access to that instance. This can be useful for managing resources such as database connections or user sessions in a fitness tracker website.
-1. Decorator Pattern: The Decorator pattern allows behavior to be added to individual objects dynamically, without affecting the behavior of other objects from the same class. This could be used to add additional features or customization options to fitness tracking functionalities.
 
 ## Principles
 1. Single Responsibility Principle (SRP): Each class or module should have only one reason to change. For example, classes responsible for handling user authentication should not also be responsible for data persistence or fitness data analysis.
-1. Open/Closed Principle (OCP): Software entities should be open for extension but closed for modification. This means that new functionality can be added without altering existing code. For instance, new types of fitness activities or tracking metrics can be added without changing the core tracking system.
-1. Liskov Substitution Principle (LSP): Objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program. In the context of a fitness tracker, this means that any subclass of a FitnessActivity should be able to substitute for the superclass without causing errors or unexpected behavior.
 1. Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they don't use. Interfaces should be specific to the needs of the client. For instance, different types of users (e.g., regular users, trainers) may require different interfaces or access levels in the system.
 1. Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. This promotes decoupling and flexibility. For example, instead of directly instantiating a specific database class, the fitness tracker might depend on an abstract repository interface, allowing different database implementations to be used without changing the client code.
 
