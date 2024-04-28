@@ -6,26 +6,8 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 2. Nutritionists: Professionals providing nutritional guidance through articles, meal plans, and personalized consultations to support users' fitness goals.
 3. Fitness Experts: Experts in exercise science and training, offering tailored workout plans, tips, and motivational content to help users achieve their fitness objectives effectively and safely. 
 
-# Functional Requirement
-1. The user shall create account.
-1. The user shall manage the profile.
-1. The website records steps, distance, calories burned and other fitness metrics.
-1. The user shall set fitness goals.
-1. The website shall display summaries of user's fitness progress.
-1. The website shall send reminders, achievement notifications and goal updates.
-
-# Quality Attributes
-1. The website shall load quickly.
-1. The website shall secure user login and access control to prevent unauthorized access.
-1. The website shall be accessible 24/7.
-1. The website shall regularly back up user data and have recovery mechanisms.
-1. The website shall provide a pleasant and efficient interaction for users.
-
-# Constraints
-1. Complying with health and data protection regulations, especially regarding personal health information.
-1. Optimizing loading and response times, ensuring reliability, and minimizing downtime.
-1. Prioritizing user-friendly interfaces, responsiveness, and accessibility.
-1. Safeguarding user data privacy, implementing secure authentication, and protecting transactions.
+# Context
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/f971ecf8-bc57-42ef-9b0d-d4acee9e7cb5)
 
 # Use Case
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/914ff4b6-a6bf-4abf-a3f1-56c858461cb7)
@@ -86,8 +68,26 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 |Postcondition|  Users receive personalized workout plans tailored to their goals, fitness level, preferences, and any relevant medical considerations. These plans may include details such as exercise selection, sets, reps, intensity, duration, and frequency |
 |Description | Offering tailored workout plans on a fitness tracker website involves personalized programs designed by fitness professionals to help users achieve their fitness goals safely and effectively. Users set up profiles, discuss needs, and receive customized plans with varied exercises and progression. Safety and effectiveness are prioritized, with access to instructional content and integration with tracking features. Feedback and adjustments ensure continued progress, fostering engagement and support for users throughout their fitness journey |
 
-# Context
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/f971ecf8-bc57-42ef-9b0d-d4acee9e7cb5)
+# Functional Requirement
+1. The user shall create account.
+1. The user shall manage the profile.
+1. The website records steps, distance, calories burned and other fitness metrics.
+1. The user shall set fitness goals.
+1. The website shall display summaries of user's fitness progress.
+1. The website shall send reminders, achievement notifications and goal updates.
+
+# Quality Attributes
+1. The website shall load quickly.
+1. The website shall secure user login and access control to prevent unauthorized access.
+1. The website shall be accessible 24/7.
+1. The website shall regularly back up user data and have recovery mechanisms.
+1. The website shall provide a pleasant and efficient interaction for users.
+
+# Constraints
+1. Complying with health and data protection regulations, especially regarding personal health information.
+1. Optimizing loading and response times, ensuring reliability, and minimizing downtime.
+1. Prioritizing user-friendly interfaces, responsiveness, and accessibility.
+1. Safeguarding user data privacy, implementing secure authentication, and protecting transactions.
 
 # Assumptions
 1. Expecting users to actively engage with tracking features and social aspects.
