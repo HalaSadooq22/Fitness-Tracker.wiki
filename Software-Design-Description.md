@@ -9,6 +9,7 @@ The scope for designing a fitness tracker website encompasses creating an intuit
 ## overview 
 A fitness tracker is a wearable device or app that monitors physical activity, health, and fitness. It tracks steps, calories, workouts, heart rate, and sleep patterns. Users can set and track goals, sync data with smartphones, and receive real-time feedback and insights to improve overall health and fitness.
 The layered pattern is a design pattern used in software development to organize the codebase into distinct layers with specific responsibilities. Each layer in the pattern has a particular role and communicates only with the layers directly adjacent to it. This separation of concerns promotes modularity, making the system easier to understand, maintain, and scale.
+
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/9a8d3400-cbbe-4d66-8b25-af9263da4bfc)
 
 
