@@ -85,7 +85,7 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 |Postcondition|  Users receive personalized workout plans tailored to their goals, fitness level, preferences, and any relevant medical considerations. These plans may include details such as exercise selection, sets, reps, intensity, duration, and frequency |
 |Description | Offering tailored workout plans on a fitness tracker website involves personalized programs designed by fitness professionals to help users achieve their fitness goals safely and effectively. Users set up profiles, discuss needs, and receive customized plans with varied exercises and progression. Safety and effectiveness are prioritized, with access to instructional content and integration with tracking features. Feedback and adjustments ensure continued progress, fostering engagement and support for users throughout their fitness journey |
 
-# Functional Requirement
+# Functional Requirements
 1. The user shall create account.
 1. The user shall manage the profile.
 1. The website records steps, distance, calories burned and other fitness metrics.
