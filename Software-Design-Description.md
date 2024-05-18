@@ -1,9 +1,15 @@
 Table of Content
-1. [Introduction](Introduction)
+1. [Introduction](#Introduction)
 
-2. [How to log in](#How-to-log-in)
+1.  [System Architecture ](#System-Architecture )
 
-3. [How to submit](#How-to-submit)
+1. [Design patterns and Principles](#Design-patterns-and-Principles)
+
+1. [Data Design](#Data-Design)
+
+1. [User Interface Design](#User-Interface-Design)
+
+1. [Dependencies](#Dependencies)
 
 # Introduction 
 ## Purpose 
