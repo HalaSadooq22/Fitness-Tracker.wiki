@@ -1,3 +1,10 @@
+Table of Content
+1. [Introduction](Introduction)
+
+2. [How to log in](#How-to-log-in)
+
+3. [How to submit](#How-to-submit)
+
 # Introduction 
 ## Purpose 
 The purpose of designing a fitness tracker website is to provide users with a centralized platform to monitor, track, and optimize their fitness and wellness journey. By offering features such as activity tracking, goal setting, personalized recommendations, and social interaction, the website aims to empower users to achieve their fitness objectives more effectively. It serves as a valuable tool for tracking progress, gaining insights into health metrics, and staying motivated through gamification and community support. Additionally, the website facilitates data-driven decision-making by presenting users with actionable information and resources tailored to their individual needs and preferences. Ultimately, the purpose is to promote healthier lifestyles, encourage regular physical activity, and foster a sense of accountability and achievement among users.
