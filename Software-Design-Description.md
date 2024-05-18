@@ -58,6 +58,62 @@ The layered pattern is a design pattern used in software development to organize
 https://www.figma.com/file/BKvyWgSMY1FMiL64CCbxOJ/Untitled?type=design&node-id=0%3A1&mode=design&t=Siuam5CQhOtNXTB6-1
 
 ## User Guide
+### Functional Documentation
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5ff0705b-e85b-4a25-901d-210f8a9946b7)
+
+This is the first page that will appear when the user open the website , there will be two options sign up or login.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/69844ac2-a534-4b5a-9d66-96389629aeaf)
+
+This page will appear when the user click on login which means that the user has already an account so he will fill up his email and password, and there's a submit button.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/bf3c56bb-9dc7-4446-ab18-570eab32cf05)
+
+This page will appear if the user press on forget password button, so he will update his password to a new one.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/ed69fa10-da54-44fa-b1ee-0df3dee7c12d)
+
+This page will appear if the user click on submit, the user must fill up his first name, last name, email and password.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d4dc42b5-5bd3-40ba-87e5-0c76b7708039)
+
+This page is the "get started" page to fill up the user information
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/788dc162-3729-4b97-a704-3969e4a934f1)
+
+The user must fill up his height, weight, age, sex, if he has any special conditions and Goal.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/808e657d-944e-4244-b9f2-32d6b8b74be5)
+
+The user should choose one of the plans that will appear.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e16ad716-8d1c-4134-aa6b-d91b0acd44cd)
+
+This page will include a summary of the plan that the user chose and the payment method.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/0e528f1a-4f60-44f3-a772-ff36f020982f)
+
+This is the Home page that includes the progress towards goals, Upcoming Activities and Recent Achievements.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/aeb75fd5-0520-4468-beb6-084397a370dd)
+
+This is the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/0ce0facc-123b-4cc8-a6c1-337dec0f83c1)
+
+This is the Activity Tracker page which includes details such as exercise type, duration, intensity, distance, and calories burned, Users may also have the option to add notes.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/4f38cd4c-b374-49ff-b8c8-d9f4c777756d)
+
+This is the Nutrition Tracker page which includes details such as exercise type, duration, intensity, distance, and calories burned, Users may also have the option to add notes.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e77f949b-31e6-47c2-8429-ebaed216d659)
+
+This is the Calendar page which the user can view color-coded events for different types of activities and navigate between dates to see past and future entries.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/8a8ae758-59bf-4a66-9284-fa76fea67727)
+
+This is the Profile and Settings page where user can manage their account information, and this page includes Update Personal Updates, Change Password, Change Info and Change Plan.
 
 ## Navigations 
 1. Homepage/Dashboard:
