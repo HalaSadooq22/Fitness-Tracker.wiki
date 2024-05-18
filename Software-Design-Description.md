@@ -1,9 +1,9 @@
 Table of Content
 1. [Introduction](#Introduction)
 
-1.  [System Architecture ](#System-Architecture )
+1. [System Architecture ](#System-Architecture )
 
-1. [Design patterns and Principles](#Design-patterns-and-Principles)
+1. [Design Patterns and Principles](#Design-patterns-and-Principles)
 
 1. [Data Design](#Data-Design)
 
