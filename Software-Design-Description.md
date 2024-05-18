@@ -77,7 +77,7 @@ This page will appear if the user click on sign up, the user must fill up his fi
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d4dc42b5-5bd3-40ba-87e5-0c76b7708039)
 
-This page is the "get started" page to fill up the user information
+This page is the "get started" page to fill up the user information.
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/788dc162-3729-4b97-a704-3969e4a934f1)
 
