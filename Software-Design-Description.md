@@ -95,6 +95,10 @@ This page will include a summary of the plan that the user chose and the payment
 
 This is the Home page that includes the progress towards goals, Upcoming Activities and Recent Achievements.
 
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/37974629-6860-4a67-8957-4e89b0db4227)
+
+This is the Account Page which includes the personal information of the user.
+
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/aeb75fd5-0520-4468-beb6-084397a370dd)
 
 This is the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
@@ -120,115 +124,115 @@ This is the Profile and Settings page where user can manage their account inform
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3a9a9e94-4f01-4bb4-b819-4cbd0f9acf6e)
 
-click on login button
+Click on login button.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/bf6b5055-f860-47b2-8794-69a0ed42eb89)
 
-put your username and password then submit ,if you forgot your password you can click on forget password to create new password 
+Put your username and password then submit ,if you forgot your password you can click on forget password to create new password. 
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/5a43aa10-6a31-42dc-bc05-fc773d06266f)
 
-when you click on forget password this page will appear , you should put your email or phone number and you will receive an email or message to change it
+When you click on forget password this page will appear , you should put your email or phone number and you will receive an email or message to change it.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/6f913578-4937-4bc2-82fe-eace911f8b88)
 
-when you press submit it will take you to start page 
+When you press submit it will take you to start page.
 
 #### How to sign up?   
  
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/7dd0341a-c252-43c6-83fe-2c7a4c423e1a)
 
-first you should click on sign up 
+First you should click on sign up.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/344aa8b2-a0f6-440f-9101-37166baa4a56)
 
-the user should enter their email ,password ,phone ,first name, last name ,if you forget your password you should click on forget password
+The user should enter his email, password, phone, first name and last name, if you forget your password you should click on forget password
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/4fd41d00-7385-48bf-a586-4bdc97b236ea)
 
-when you click on forget password this page will appear , you should put your email or phone number and you will receive an email or message to change it
+When you click on forget password this page will appear, you should put your email or phone number and you will receive an email or message to change it.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/6f913578-4937-4bc2-82fe-eace911f8b88)
 
-when you press submit it will take you to start page
+When you press submit it will take you to start page.
 
 #### How to add your information?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/6f913578-4937-4bc2-82fe-eace911f8b88)
 
-click on info 
+Click on info.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/aabc114a-484f-427f-ba81-95ba3e1aa223)
 
-add your hight ,wight, age, sex, and any information if you have any disease or special condition , and set your goal ,then click submit 
+Add your hight ,wight, age, sex, any information if you have any disease or special condition and set your goal, then click submit.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/28c32a13-8a68-44ef-b86e-52253ed26a93)
 
-when you click submit this page will appear it have many plans based on information you entered you can click on select to choose the plan 
+When you click submit this page will appear it have many plans based on information you entered you can click on select to choose the plan.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/ea8eb454-ab53-4409-830f-8ccdef5c2367)
 
-when you enter select more details about the plan will appear ,if you like the plan add a payment method then press confirm  
+When you enter select more details about the plan will appear, if you like the plan add a payment method then press confirm.
  
 #### How to view the account page?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
-click on the dark circle on the top 
+Click on the dark circle on the top.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/b12ede7f-e7ff-4e94-9ea8-1e5558815fa7)
 
-then the account page will appear 
+Then the account page will appear.
 
 #### How to view the menu?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
-click on three dashes on the top 
+Click on three dashes on the top.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-then the menu will appear, you can view the dashboard ,activity tracker ,nutrition tracker ,calendar and profile and sittings 
+Then the menu will appear, you can view the dashboard ,activity tracker ,nutrition tracker ,calendar and profile and sittings.
 
 #### How to update personal details?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-click on profile and sittings from menu 
+Click on profile and sittings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
-then click on update personal info 
+Then click on update personal info. 
 
 #### How to change password?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-click on profile and sittings from menu 
+Click on profile and sittings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
-then click on change password 
+Then click on change password.
 
 #### How to change info?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-click on profile and sittings from menu 
+Click on profile and sittings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
-then click on change info
+Then click on change info.
 
 #### How to change plan?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-click on profile and sittings from menu 
+Click on profile and sittings from menu. 
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
-then click on change plan
+Then click on change plan.
 
 ## Navigations 
 1. Homepage/Dashboard:
