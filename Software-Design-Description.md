@@ -115,6 +115,9 @@ This is the Calendar page which the user can view color-coded events for differe
 
 This is the Profile and Settings page where user can manage their account information, and this page includes Update Personal Updates, Change Password, Change Info and Change Plan.
 
+### Task-Oriented Documentation
+
+
 ## Navigations 
 1. Homepage/Dashboard:
 Upon logging in, users are directed to the homepage or dashboard, which serves as the central hub for accessing key features and information.
