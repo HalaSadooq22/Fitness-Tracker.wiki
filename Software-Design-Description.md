@@ -57,6 +57,8 @@ The layered pattern is a design pattern used in software development to organize
 
 https://www.figma.com/file/BKvyWgSMY1FMiL64CCbxOJ/Untitled?type=design&node-id=0%3A1&mode=design&t=Siuam5CQhOtNXTB6-1
 
+## User Guide
+
 ## Navigations 
 1. Homepage/Dashboard:
 Upon logging in, users are directed to the homepage or dashboard, which serves as the central hub for accessing key features and information.
