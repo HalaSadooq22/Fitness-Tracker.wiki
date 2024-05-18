@@ -14,6 +14,7 @@ The layered pattern is a design pattern used in software development to organize
 
 
 ## Components
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/a23af26e-64b3-4756-929d-48aa82f07b28)
 
 
 ## Interactions
