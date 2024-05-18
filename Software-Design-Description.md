@@ -71,9 +71,9 @@ This page will appear when the user click on login which means that the user has
 
 This page will appear if the user press on forget password button, so he will update his password to a new one.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/ed69fa10-da54-44fa-b1ee-0df3dee7c12d)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/91230d0b-3b83-46f6-9da3-cd4b6886610b)
 
-This page will appear if the user click on submit, the user must fill up his first name, last name, email and password.
+This page will appear if the user click on sign up, the user must fill up his first name, last name, email and password.
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d4dc42b5-5bd3-40ba-87e5-0c76b7708039)
 
