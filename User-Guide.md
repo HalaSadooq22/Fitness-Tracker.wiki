@@ -179,15 +179,13 @@ The 3 dashes on the top right will take you to the navigation menu which include
 ## Explanations of data input methods
 Data input methods in a fitness tracker website allow users to record various aspects of their physical activity, nutrition, and health. such as:
 1. Manual Entry: Users can manually input their data directly into the website's interface. This includes entering information such as the duration and type of physical activity (e.g., running, cycling, swimming), the number of steps taken, distance covered, calories consumed, and other relevant metrics. Manual entry is useful when users want to record activities that aren't automatically tracked by wearable devices or apps.
-1. Mobile App Integration: Some fitness tracker websites have companion mobile apps that users can download to their smartphones or tablets. These apps often offer similar features to the website but are optimized for mobile use. Users can input data directly into the app, including logging physical activities, recording food intake, tracking water consumption, and monitoring weight changes. Data entered in the app can sync with the website, ensuring seamless integration across different devices.
 1. Barcode Scanning: For nutrition tracking, some fitness tracker websites allow users to scan the barcodes of packaged food items using their smartphone camera. This quickly retrieves nutritional information such as calories, macronutrients (carbohydrates, proteins, fats), and serving sizes, which can then be logged into the user's food diary.
+
 ## Details on exporting or saving data
 Exporting or saving data from a fitness tracker website is essential for users who want to keep records of their progress, analyze their trends over time, or share their data with healthcare professionals, coaches, or friends. such as:
 1. Export to File Formats: Many fitness tracker websites allow users to export their data in various file formats such as CSV (Comma-Separated Values), XLSX (Excel Spreadsheet), or PDF (Portable Document Format). Users can typically select the time range and specific data they want to export, such as activity logs, nutrition diaries, sleep patterns, weight changes, etc.
 1. Email or Cloud Storage: Some fitness tracker websites offer the option to email exported data files directly to the user's email address or save them to cloud storage services like Dropbox, Google Drive, or iCloud. This allows users to access their data from any device and ensures that it's securely backed up.
-1. Integration with Third-Party Apps: Fitness tracker websites may integrate with third-party apps and platforms that specialize in data analysis, visualization, or health management. Users can authorize data sharing between the fitness tracker website and these external services, allowing for more advanced data processing and insights.
 1. Printing: Users may have the option to print their data directly from the website's interface, either in a summarized format or as detailed reports. This is useful for users who prefer physical copies of their data or want to share it in a printed format.
-1. Custom Reports: Some fitness tracker websites offer customizable reporting tools that allow users to create personalized reports based on their specific data preferences and requirements. Users can choose which metrics to include, adjust the formatting, and generate reports tailored to their needs.
 
 # Troubleshooting and FAQs
 ## Common issues and solutions
@@ -203,7 +201,7 @@ Exporting or saving data from a fitness tracker website is essential for users w
 A: To set up your account, visit the website's homepage and look for the "Sign Up" or "Sign Up" button. Follow the prompts to enter your 
 information, such as name, email, and password, to create your account.
 1. Q: What types of metrics can I track with the fitness tracker website?
-A: You can track various metrics such as steps taken, distance traveled, calories burned, active minutes, heart rate (if applicable), sleep duration, and more, depending on the features offered by the website.
+A: You can track various metrics such as steps taken, distance travelled, calories burned, active minutes, heart rate (if applicable), sleep duration, and more, depending on the features offered by the website.
 1. Q: How accurate are the calorie counts and other metrics provided by the website?
 A: The accuracy of calorie counts and other metrics can vary based on factors like the quality of data input, device accuracy, and algorithm used by the website. While they provide helpful estimates, they may not be 100% accurate for everyone.
 1. Q: Is my data secure and private on the fitness tracker website?
