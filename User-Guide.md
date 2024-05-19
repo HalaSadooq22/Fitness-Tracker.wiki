@@ -53,7 +53,7 @@ This is the Home page that includes the progress towards goals, Upcoming Activit
 
 The black button on the top left will take you to the Account Page which includes the personal information of the user.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5242bd83-1997-45bd-801a-76d53cc9ddc4)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/10478070-c1b0-4975-804b-8e80ab8f8846)
 
 The 3 dashes on the top right will take you to the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
 
