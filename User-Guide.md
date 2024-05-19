@@ -139,11 +139,11 @@ This is the Profile and Settings page where user can manage their account inform
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
-3. Click on profile and sittings from menu.
+1. Click on profile and sittings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
-4. Then click on update personal info. 
+2. Then click on update personal info. 
 
 ### How to change password?
 
