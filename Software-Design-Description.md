@@ -102,7 +102,6 @@ They can update personal details, set preferences for notifications and reminder
 1. Nutrition Tracker: This component helps users monitor their dietary intake and nutritional habits. It may feature a food diary where users can log meals, snacks, and beverages consumed throughout the day, along with nutritional information such as calories, macronutrients, and micronutrients.
 1. Goal Setting: Goal setting allows users to define specific fitness objectives and track their progress towards achieving them. Users can set goals related to weight loss, muscle gain, endurance improvement, or other fitness targets, and the website provides feedback and motivation to help them stay on track.
 1. Profile and Settings: The profile and settings section allows users to manage their account information, customize preferences, and adjust privacy settings. Users can update their personal details, set preferences for notifications and reminders, and configure privacy settings for sharing data with other users or social networks.
-1. Social Features: Social features encourage community engagement and interaction among users of the fitness tracker website. This may include activity feeds, leaderboards, challenges, and sharing options that enable users to connect with friends, join groups, and celebrate achievements together.
 
 # Dependencies
 ## External Libraries
