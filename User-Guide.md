@@ -249,12 +249,12 @@ Incident Response Plan: Develop an incident response plan outlining procedures f
 
 # Support and contact information
 ## Contact details for customer support
-Email: support@fitnesstracker.com
-Phone: 1-800-555-1234 (Mon-Fri, 9 AM - 6 PM EST)
-Live Chat: Available during business hours
-Mailing Address: Fitness Tracker Inc., 123 Health St., Wellness City, WW 56789
-Social Media: Facebook, Twitter, Instagram
-FAQ: FAQ page link
+* Email: support@fitnesstracker.com
+* Phone: 1-800-555-1234 (Mon-Fri, 9 AM - 6 PM EST)
+* Live Chat: Available during business hours
+* Mailing Address: Fitness Tracker Inc., 123 Health St., Wellness City, WW 56789
+* Social Media: Facebook, Twitter, Instagram
+* FAQ: FAQ page link
 
 ## Links to online resources, forums, or community support
 
