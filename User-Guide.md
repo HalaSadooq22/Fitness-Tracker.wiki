@@ -218,13 +218,10 @@ A: It's recommended to review and adjust your goals periodically based on your p
 1. Explore Features: Familiarize yourself with all the features offered by the website, such as activity tracking, nutrition tracking, goal setting, Experiment with different features to find what works best for you.
 1. Review Your Data: Regularly review your fitness data and analyze your progress over time. Look for trends, patterns, and areas for improvement, and adjust your goals or strategies accordingly.
 1. Adjust as Needed: Be flexible and willing to adjust your goals, settings, and strategies as needed based on your progress and changing circumstances. Listen to your body and make modifications to your routine as necessary.
-1. Celebrate Milestones: Celebrate your achievements and milestones along the way, whether it's reaching a fitness goal, completing a challenge, or making positive lifestyle changes. Acknowledging your progress will help keep you motivated and inspired.
-Seek Support: Don't hesitate to reach out to the website's customer support team if you have any questions, issues, or feedback. They're there to help you make the most of your experience with the website.
 
 ## Best practices to enhance user experience
-1. Intuitive Design: Design the website with a clean, intuitive layout that makes it easy for users to navigate and find the information they need. Use clear labeling, visual cues, and consistent design elements to guide users through the site.
+1. Intuitive Design: Design the website with a clean, intuitive layout that makes it easy for users to navigate and find the information they need. Use clear labelling, visual cues, and consistent design elements to guide users through the site.
 1. Personalization: Provide personalized recommendations, insights, and feedback based on each user's activity, goals, and preferences. Tailor the user experience to meet individual needs and interests to increase engagement and motivation.
-1. Mobile Optimization: Ensure the website is fully responsive and optimized for mobile devices, as many users may access it on smartphones or tablets. Prioritize mobile-friendly design elements, such as large buttons and easy-to-read text, to improve usability on smaller screens.
 1. Fast Load Times: Optimize the website's performance to minimize load times and ensure a smooth user experience. Compress images, reduce server requests, and utilize caching techniques to speed up page loading and keep users engaged.
 1. Clear Instructions: Provide clear, concise instructions on how to use the website's features, track activities, set goals, and interpret data. Use tooltips, help icons, and onboarding tutorials to assist users who may be new to fitness tracking.
 1. Progress Tracking: Implement visual progress tracking tools, such as charts, graphs, and progress bars, to help users monitor their achievements and stay motivated. Highlight milestones, accomplishments, and areas for improvement to encourage continued engagement.
@@ -238,10 +235,6 @@ Seek Support: Don't hesitate to reach out to the website's customer support team
 This role typically has full control and access to all features and functionalities of the website.
 Admins can manage user accounts, set permissions, customize settings, and access all data and analytics.
 They may also have the ability to add or remove features, integrate third-party services, and configure advanced settings.
-1. Coach or Trainer:
-Coaches or trainers may have elevated privileges compared to regular users, allowing them to oversee and support multiple clients or team members.
-They can view and analyze the fitness data of their clients, provide personalized feedback, and create customized workout plans or goals.
-Coaches may have the ability to communicate directly with their clients through messaging or coaching features within the website.
 1. User or Member:
 Regular users or members have standard access to the website's features based on their subscription or membership level.
 They can track their own fitness activities, set personal goals, log nutrition data, participate in challenges, and interact with the community.
@@ -256,7 +249,6 @@ However, guests typically have limited interaction capabilities and cannot track
 User Authentication: Require strong user authentication methods, such as passwords, biometrics (e.g., fingerprint or facial recognition), or two-factor authentication (2FA). Encourage users to create complex passwords and periodically update them.
 1. Authorization: Implement role-based access control (RBAC) to manage user permissions and restrict access to sensitive features or data based on user roles. Assign permissions to users or groups based on their responsibilities and privileges.
 1. Data Encryption: Encrypt sensitive user data, such as personal information, health records, and payment details, stored in the website's databases. Utilize strong encryption algorithms and secure key management practices to safeguard data at rest.
-1. Third-Party Integration Security: Vet third-party integrations, plugins, or APIs used by the website for security vulnerabilities and ensure they adhere to industry standards and best practices. Limit data sharing with third parties to only essential information and obtain user consent when necessary.
 1. Data Minimization: Collect and retain only the minimum amount of user data necessary for the website's functionality. Avoid storing sensitive information that is not required for core features and regularly purge outdated or unnecessary data to reduce the risk of data breaches.
 1. Secure Payments: If the website handles payment transactions, implement robust payment security measures such as tokenization, PCI DSS compliance, and secure payment gateways to protect users' financial information from unauthorized access or fraud.
 1. Privacy Policies: Clearly communicate the website's privacy policies, data handling practices, and security measures to users through a transparent privacy policy. Provide users with options to control their privacy settings, manage data sharing preferences, and revoke consent for data processing.
@@ -266,12 +258,9 @@ Incident Response Plan: Develop an incident response plan outlining procedures f
 ## Contact details for customer support
 * Email: support@fitnesstracker.com
 * Phone: 1-800-555-1234 (Mon-Fri, 9 AM - 6 PM EST)
-* Live Chat: Available during business hours
 * Mailing Address: Fitness Tracker Inc., 123 Health St., Wellness City, WW 56789
 * Social Media: Facebook, Twitter, Instagram
 * FAQ: FAQ page link
-
-## Links to online resources, forums, or community support
 
 # Glossary 
 ## Definition of key terms and acronyms used in the user guide 
