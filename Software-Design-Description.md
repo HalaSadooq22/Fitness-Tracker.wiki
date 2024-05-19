@@ -40,7 +40,6 @@ The layered pattern is a design pattern used in software development to organize
 
 ## Principles
 1. Single Responsibility Principle (SRP): Each class or module should have only one reason to change. For example, classes responsible for handling user authentication should not also be responsible for data persistence or fitness data analysis.
-1. Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they don't use. Interfaces should be specific to the needs of the client. For instance, different types of users (e.g., regular users, trainers) may require different interfaces or access levels in the system.
 1. Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. This promotes decoupling and flexibility. For example, instead of directly instantiating a specific database class, the fitness tracker might depend on an abstract repository interface, allowing different database implementations to be used without changing the client code.
 
 # Data Design
@@ -104,12 +103,6 @@ They can update personal details, set preferences for notifications and reminder
 1. Profile and Settings: The profile and settings section allows users to manage their account information, customize preferences, and adjust privacy settings. Users can update their personal details, set preferences for notifications and reminders, and configure privacy settings for sharing data with other users or social networks.
 
 # Dependencies
-## External Libraries
-1. Spring Framework: One of the most popular Java frameworks for building web applications. It provides comprehensive infrastructure support for developing Java applications.
-1. Spring Boot: A part of the Spring Framework, Spring Boot is an opinionated framework that simplifies the setup and development of Spring-based applications. It's commonly used for creating RESTful APIs and backend services.
-1. Hibernate: An object-relational mapping (ORM) framework for Java. Hibernate simplifies database programming in Java applications by handling the mapping between Java objects and database tables.
-1. Apache Tomcat: A web server and servlet container that is often used to deploy Java web applications. It provides a runtime environment for Java Servlets and JavaServer Pages (JSP).
-
 ## Services
 1. Nutrition APIs: APIs such as the USDA FoodData Central API or nutritionix API provide access to extensive databases of nutritional information for various foods and ingredients. Integrating such APIs enables users to track their calorie intake, macronutrient consumption, and overall nutrition within the fitness tracker website.
 1. Location and Mapping APIs: Services like Google Maps API or Mapbox API can be integrated to provide features like tracking outdoor activities such as running or cycling routes, displaying maps of workout locations, and calculating distances traveled.
