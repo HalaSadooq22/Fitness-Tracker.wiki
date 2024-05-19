@@ -67,7 +67,7 @@ A well-designed login process ensures a balance between ease of use and security
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/c7060877-bc68-4c6e-a096-ccdcdc291532)
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/97af413a-2882-45de-97e5-6fe329dfb6e0)
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d5bf4806-df08-41bb-9e7b-abaf03afff64)
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e439f0f9-65b0-4bb8-9c1e-be2a1003eea8)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/73b2dad7-b05e-493e-9c80-cb2a65d25848)
 
 https://www.figma.com/file/BKvyWgSMY1FMiL64CCbxOJ/Untitled?type=design&node-id=0%3A1&mode=design&t=Siuam5CQhOtNXTB6-1
 
