@@ -1,3 +1,22 @@
+# Table of Content
+1. [Introduction](#Introduction)
+
+1. [User interface overview](#User-interface-overview)
+
+1. [Feathers and functionality](#Feathers-and-functionality)
+
+1. [Data input and output](#Data-input-and-output)
+
+1. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+
+1. [Tips and best practices](#Tips-and-best-practices)
+
+1. [User permissions and security](#User-permissions-and-security)
+
+1. [Support and contact information](#Support-and-contact-information)
+
+1. [Glossary](#Glossary)
+
 # Introduction 
 ## Overview of the software
 The fitness tracker website offers users:
