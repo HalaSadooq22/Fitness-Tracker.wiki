@@ -30,11 +30,11 @@ Prerequisites for using a fitness tracker website may include Internet Access, C
 This is the Home page that includes the progress towards goals, Upcoming Activities and Recent Achievements.
 
 ## Explanation of menus, buttons, icons, and other interactive components
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/37974629-6860-4a67-8957-4e89b0db4227)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/03478553-ea99-4b54-9585-da9a19cffff0)
 
 The black button on the top left will take you to the Account Page which includes the personal information of the user.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/aeb75fd5-0520-4468-beb6-084397a370dd)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5242bd83-1997-45bd-801a-76d53cc9ddc4)
 
 The 3 dashes on the top right will take you to the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
 
