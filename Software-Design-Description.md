@@ -31,7 +31,9 @@ The layered pattern is a design pattern used in software development to organize
 
 
 ## Interactions
-![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3de316d3-7489-473f-b7f6-53467492ca82)
+A well-designed login process ensures a balance between ease of use and security. By following these steps and incorporating robust security measures, the user can create a seamless and secure login experience for users on the website.
+
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/11438501-b7d5-46d3-b994-c96292ca99a8)
 
 # Design Patterns and Principles 
 ## Design Patterns
