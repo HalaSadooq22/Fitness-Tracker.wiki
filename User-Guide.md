@@ -139,7 +139,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/7ce09116-c20c-4cb0-8c1d-ed29b1096c3f)
 
-1. Click on profile and sittings from menu.
+1. Click on profile and settings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
@@ -149,7 +149,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/de8c8dad-b8df-4ccd-a737-66597e3a0632)
 
-1. Click on profile and sittings from menu.
+1. Click on profile and settings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
@@ -159,7 +159,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5adac95c-84ee-42e5-a3ae-cf87a9eb5a5c)
 
-1. Click on profile and sittings from menu.
+1. Click on profile and settings from menu.
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
@@ -169,7 +169,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/30206bdc-dbb9-499e-93e0-88b8f1360ffc)
 
-1. Click on profile and sittings from menu. 
+1. Click on profile and settings from menu. 
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
