@@ -1,67 +1,48 @@
-# User Guide
-## Functional Documentation
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5ff0705b-e85b-4a25-901d-210f8a9946b7)
+# Introduction 
+## Overview of the software
+The fitness tracker website offers users:
+1. Registration/Login: Create an account or log in.
+1. Dashboard: View summarized fitness data.
+1. Activity Tracking: Log physical activities.
+1. Goal Setting: Set fitness goals and track progress.
+1. Nutrition Tracking: Log food intake and track nutrition.
+1. Workout Plans: Access pre-built routines.
+1. Privacy & Security: Ensure data protection.
+In essence, it's a comprehensive platform to monitor, plan, and optimize your fitness journey.
 
-This is the first page that will appear when the user open the website , there will be two options sign up or login.
+## Purpose of the user guide
+The purpose of a user guide is to:
+1. Orient users to the product or service.
+1. Provide clear instructions for usage.
+1. Offer troubleshooting solutions.
+1. Serve as a reference manual.
+1. Provide optimization tips.
+1. Ensure safety and responsible usage.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/69844ac2-a534-4b5a-9d66-96389629aeaf)
+## Target audience and prerequisites 
+The target audience for a fitness tracker website typically includes individuals who are interested in monitoring and improving their physical activity levels, overall health, and fitness goals. This audience can vary widely, including Fitness Enthusiasts, Beginners, Health-Conscious Individuals and Athletes.
+Prerequisites for using a fitness tracker website may include Internet Access, Compatible Device, Basic Computer Skills and Health Information.
 
-This page will appear when the user click on login which means that the user has already an account so he will fill up his email and password, and there's a submit button.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/bf3c56bb-9dc7-4446-ab18-570eab32cf05)
-
-This page will appear if the user press on forget password button, so he will update his password to a new one.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/91230d0b-3b83-46f6-9da3-cd4b6886610b)
-
-This page will appear if the user click on sign up, the user must fill up his first name, last name, email and password.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d4dc42b5-5bd3-40ba-87e5-0c76b7708039)
-
-This page is the "get started" page to fill up the user information.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/788dc162-3729-4b97-a704-3969e4a934f1)
-
-The user must fill up his height, weight, age, sex, if he has any special conditions and Goal.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/808e657d-944e-4244-b9f2-32d6b8b74be5)
-
-The user should choose one of the plans that will appear.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e16ad716-8d1c-4134-aa6b-d91b0acd44cd)
-
-This page will include a summary of the plan that the user chose and the payment method.
-
+# User interface overview
+## Description of the main interface elements
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/0e528f1a-4f60-44f3-a772-ff36f020982f)
 
 This is the Home page that includes the progress towards goals, Upcoming Activities and Recent Achievements.
 
+## Explanation of menus, buttons, icons, and other interactive components
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/37974629-6860-4a67-8957-4e89b0db4227)
 
-This is the Account Page which includes the personal information of the user.
+The black button on the top left will take you to the Account Page which includes the personal information of the user.
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/aeb75fd5-0520-4468-beb6-084397a370dd)
 
-This is the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
+The 3 dashes on the top right will take you to the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/0ce0facc-123b-4cc8-a6c1-337dec0f83c1)
-
-This is the Activity Tracker page which includes details such as exercise type, duration, intensity, distance, and calories burned, Users may also have the option to add notes.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/4f38cd4c-b374-49ff-b8c8-d9f4c777756d)
-
-This is the Nutrition Tracker page which includes details such as exercise type, duration, intensity, distance, and calories burned, Users may also have the option to add notes.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e77f949b-31e6-47c2-8429-ebaed216d659)
-
-This is the Calendar page which the user can view color-coded events for different types of activities and navigate between dates to see past and future entries.
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/8a8ae758-59bf-4a66-9284-fa76fea67727)
-
-This is the Profile and Settings page where user can manage their account information, and this page includes Update Personal Updates, Change Password, Change Info and Change Plan.
-
-## Task-Oriented Documentation
-### How to login?
+# Feathers and functionality
+## Detailed explanations of each major feature
+## Step-by-step guide for using specific functions
+### Task-Oriented Documentation
+#### How to login?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3a9a9e94-4f01-4bb4-b819-4cbd0f9acf6e)
 
@@ -79,7 +60,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 4. When you press submit it will take you to start page.
 
-### How to sign up?   
+#### How to sign up?   
  
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/7dd0341a-c252-43c6-83fe-2c7a4c423e1a)
 
@@ -97,7 +78,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 4. When you press submit it will take you to start page.
 
-### How to add your information?
+#### How to add your information?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/6f913578-4937-4bc2-82fe-eace911f8b88)
 
@@ -115,7 +96,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 4. When you enter select more details about the plan will appear, if you like the plan add a payment method then press confirm.
  
-### How to view the account page?
+#### How to view the account page?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
@@ -125,7 +106,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 2. Then the account page will appear.
 
-### How to view the menu?
+#### How to view the menu?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
@@ -135,7 +116,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 2. Then the menu will appear, you can view the dashboard ,activity tracker ,nutrition tracker ,calendar and profile and sittings.
 
-### How to update personal details?
+#### How to update personal details?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
@@ -145,7 +126,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 2. Then click on update personal info. 
 
-### How to change password?
+#### How to change password?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
@@ -155,7 +136,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 2. Then click on change password.
 
-### How to change info?
+#### How to change info?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
@@ -165,7 +146,7 @@ This is the Profile and Settings page where user can manage their account inform
 
 2. Then click on change info.
 
-### How to change plan?
+#### How to change plan?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/44b8cb64-cf66-4277-86e9-bea0e840d80a)
 
@@ -174,3 +155,43 @@ This is the Profile and Settings page where user can manage their account inform
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/f4b2f5da-501e-4054-b6c1-b5757154ac87)
 
 2. Then click on change plan.
+
+# Data input and output
+## Explanations of data input methods
+Data input methods in a fitness tracker website allow users to record various aspects of their physical activity, nutrition, and health. such as:
+1. Manual Entry: Users can manually input their data directly into the website's interface. This includes entering information such as the duration and type of physical activity (e.g., running, cycling, swimming), the number of steps taken, distance covered, calories consumed, and other relevant metrics. Manual entry is useful when users want to record activities that aren't automatically tracked by wearable devices or apps.
+1. Mobile App Integration: Some fitness tracker websites have companion mobile apps that users can download to their smartphones or tablets. These apps often offer similar features to the website but are optimized for mobile use. Users can input data directly into the app, including logging physical activities, recording food intake, tracking water consumption, and monitoring weight changes. Data entered in the app can sync with the website, ensuring seamless integration across different devices.
+1. Barcode Scanning: For nutrition tracking, some fitness tracker websites allow users to scan the barcodes of packaged food items using their smartphone camera. This quickly retrieves nutritional information such as calories, macronutrients (carbohydrates, proteins, fats), and serving sizes, which can then be logged into the user's food diary.
+## Details on exporting or saving data
+Exporting or saving data from a fitness tracker website is essential for users who want to keep records of their progress, analyze their trends over time, or share their data with healthcare professionals, coaches, or friends. such as:
+1. Export to File Formats: Many fitness tracker websites allow users to export their data in various file formats such as CSV (Comma-Separated Values), XLSX (Excel Spreadsheet), or PDF (Portable Document Format). Users can typically select the time range and specific data they want to export, such as activity logs, nutrition diaries, sleep patterns, weight changes, etc.
+1. Email or Cloud Storage: Some fitness tracker websites offer the option to email exported data files directly to the user's email address or save them to cloud storage services like Dropbox, Google Drive, or iCloud. This allows users to access their data from any device and ensures that it's securely backed up.
+1. Integration with Third-Party Apps: Fitness tracker websites may integrate with third-party apps and platforms that specialize in data analysis, visualization, or health management. Users can authorize data sharing between the fitness tracker website and these external services, allowing for more advanced data processing and insights.
+1. Printing: Users may have the option to print their data directly from the website's interface, either in a summarized format or as detailed reports. This is useful for users who prefer physical copies of their data or want to share it in a printed format.
+1. Custom Reports: Some fitness tracker websites offer customizable reporting tools that allow users to create personalized reports based on their specific data preferences and requirements. Users can choose which metrics to include, adjust the formatting, and generate reports tailored to their needs.
+
+# Troubleshooting and FAQs
+## Common issues and solutions
+1. Data Accuracy Concerns: Users might find discrepancies or inaccuracies in the recorded data, such as incorrect step counts or calorie estimates. They can address this by calibrating their device, ensuring it's worn correctly, and manually adjusting data when necessary.
+1. Compatibility Issues: Certain devices or browsers may not be fully compatible with the website, leading to display or functionality issues. Users can try accessing the website from a different device or browser, ensuring they meet the minimum system requirements.
+1. Missing Features: Users might find that the website lacks certain features they desire, such as specific workout tracking options or integration with other apps. They can provide feedback to the website's developers or explore alternative solutions that better meet their needs.
+1. Privacy Concerns: Users may have concerns about the privacy and security of their data stored on the website. They can review the website's privacy policy, adjust their privacy settings, and utilize features like two-factor authentication for added security.
+1. Performance Issues: Slow loading times or frequent crashes can hinder the user experience. Users can try clearing their browser cache, updating their browser, or accessing the website during off-peak hours when server traffic is lower.
+1. Support Assistance: Users might encounter technical issues or have questions about using the website. They can reach out to the website's customer support team for assistance, utilizing online resources such as FAQs, forums, or live chat for immediate help.
+
+## Frequently asked questions and answers
+1. Q: How do I set up my account on the fitness tracker website?
+A: To set up your account, visit the website's homepage and look for the "Sign Up" or "Sign Up" button. Follow the prompts to enter your 
+information, such as name, email, and password, to create your account.
+1. Q: What types of metrics can I track with the fitness tracker website?
+A: You can track various metrics such as steps taken, distance traveled, calories burned, active minutes, heart rate (if applicable), sleep duration, and more, depending on the features offered by the website.
+1. Q: How accurate are the calorie counts and other metrics provided by the website?
+A: The accuracy of calorie counts and other metrics can vary based on factors like the quality of data input, device accuracy, and algorithm used by the website. While they provide helpful estimates, they may not be 100% accurate for everyone.
+1. Q: Is my data secure and private on the fitness tracker website?
+A: Reputable fitness tracker websites prioritize user privacy and security. They use encryption, secure servers, and strict data policies to protect your personal information from unauthorized access.
+1. Q: How do I troubleshoot syncing issues with my device and the website?
+A: If you're experiencing syncing issues, try restarting your device, ensuring it's fully charged, checking for updates on the website and device firmware, and reauthorizing permissions.
+1. Q: Can I export my data from the website for analysis or backup?
+A: Yes, many fitness tracker websites allow users to export their data in formats like CSV or PDF. Look for the "Export Data" or "Download Data" option in the website's settings or data management section.
+1. Q: How often should I update my goals and settings on the website?
+A: It's recommended to review and adjust your goals periodically based on your progress, changing circumstances, and fitness aspirations. Regularly updating your goals helps keep you motivated and on track.
