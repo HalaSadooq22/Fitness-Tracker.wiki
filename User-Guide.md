@@ -246,3 +246,28 @@ User Authentication: Require strong user authentication methods, such as passwor
 1. Secure Payments: If the website handles payment transactions, implement robust payment security measures such as tokenization, PCI DSS compliance, and secure payment gateways to protect users' financial information from unauthorized access or fraud.
 1. Privacy Policies: Clearly communicate the website's privacy policies, data handling practices, and security measures to users through a transparent privacy policy. Provide users with options to control their privacy settings, manage data sharing preferences, and revoke consent for data processing.
 Incident Response Plan: Develop an incident response plan outlining procedures for detecting, reporting, and responding to security incidents, data breaches, or unauthorized access. Train staff members on security protocols and conduct regular drills to ensure readiness in the event of a security incident.
+
+# Support and contact information
+## Contact details for customer support
+Email: support@fitnesstracker.com
+Phone: 1-800-555-1234 (Mon-Fri, 9 AM - 6 PM EST)
+Live Chat: Available during business hours
+Mailing Address: Fitness Tracker Inc., 123 Health St., Wellness City, WW 56789
+Social Media: Facebook, Twitter, Instagram
+FAQ: FAQ page link
+
+## Links to online resources, forums, or community support
+
+# Glossary 
+## Definition of key terms and acronyms used in the user guide 
+1. Activity Tracker: A device or application that monitors and records fitness-related metrics such as steps taken, distance travelled, calories burned, and heart rate.
+1. Body Mass Index (BMI): A numerical value of a person's weight in relation to their height, used to assess whether they are underweight, normal weight, overweight, or obese.
+1. Calorie: A unit of energy. In nutrition, calories refer to the amount of energy a food provides.
+1. Heart Rate Monitor (HRM): A device that measures and records the number of heartbeats per minute.
+1. Personal Record (PR): The best performance an individual has ever achieved in a specific exercise or activity.
+1. Resting Heart Rate (RHR): The number of heartbeats per minute while at rest, indicating overall cardiovascular fitness and health.
+1. Sleep Cycle: The pattern of sleep stages that an individual goes through during the night, including light sleep, deep sleep, and REM (rapid eye movement) sleep.
+1. Step Count: The number of steps taken, often tracked by fitness devices to monitor physical activity levels.
+1. Syncing: The process of transferring data from your fitness tracker to an app or website to view and analyze your activity metrics.
+1. Total Daily Energy Expenditure (TDEE): The total number of calories burned by the body in one day, including all activities and physiological functions.
+1. Workout: A session of physical exercise or training designed to improve fitness and health.
