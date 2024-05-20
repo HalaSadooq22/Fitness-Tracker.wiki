@@ -33,25 +33,7 @@ The layered pattern is a design pattern used in software development to organize
 ## Interactions
 Users add their information to the fitness tracker website by creating an account or logging in, then setting up their profile with personal details like age and weight. They manually log physical activities or sync data from fitness devices, and track nutrition by entering meals. Users also set fitness goals, follow or input workout plans, and sync data from health apps to keep all their information centralized and up-to-date.
 
-Participant User
-Participant Fitness Tracker Website
-
-User -> Website: Create Account/Login
-Website -> User: Prompt for Personal Details
-User -> Website: Enter Personal Details (age, weight)
-Website -> User: Display Dashboard
-
-User -> Website: Log Physical Activities
-User -> Website: Sync Data from Fitness Devices
-
-User -> Website: Enter Meals for Nutrition Tracking
-User -> Website: Set Fitness Goals
-User -> Website: Follow/Input Workout Plans
-
-User -> Website: Sync Data from Health Apps
-Website -> User: Centralized and Updated Information
-
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/11438501-b7d5-46d3-b994-c96292ca99a8)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/b9dfaa1b-b0e8-4e32-b8d1-1df1c97cf060)
 
 # Design Patterns and Principles 
 ## Design Patterns
