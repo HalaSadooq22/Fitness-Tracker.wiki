@@ -5,7 +5,7 @@
 
 1. [Feathers and functionality](#Feathers-and-functionality)
 
-* [How to login?](##How-to-login?)
+* [How to login?](#How-to-login?)
 
 * [How to sign up?](##How-to-sign-up?)
 
@@ -70,7 +70,7 @@ The black button on the top left will take you to the Account Page which include
 The 3 dashes on the top right will take you to the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
 
 # Feathers and functionality
-## How to login?
+# How to login?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3a9a9e94-4f01-4bb4-b819-4cbd0f9acf6e)
 
