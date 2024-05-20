@@ -5,25 +5,25 @@
 
 1. [Feathers and functionality](#Feathers-and-functionality)
 
-* [How to login?](#How-to-login?)
+* [How to login?](##How-to-login?)
 
-* [How to sign up?](#How-to-sign-up?)
+* [How to sign up?](##How-to-sign-up?)
 
-* [How to add your information?](#How-to-add-your-information?)
+* [How to add your information?](##How-to-add-your-information?)
 
-* [How to view the account page?](#How-to-view-the-account-page?)
+* [How to view the account page?](##How-to-view-the-account-page?)
 
-* [How to view the menu?](#How-to-view-the-menu?)
+* [How to view the menu?](##How-to-view-the-menu?)
 
-* [How to update personal details?](#How-to-update-personal-details?)
+* [How to update personal details?](##How-to-update-personal-details?)
 
-* [How to change password?](#How-to-change-password?)
+* [How to change password?](##How-to-change-password?)
 
-* [How to change info?](#How-to-change-info?)
+* [How to change info?](##How-to-change-info?)
 
-* [How to change plan?](#How-to-change-plan?)
+* [How to change plan?](##How-to-change-plan?)
 
-* [How to get customer support?](#How-to-get-customer-support?)
+* [How to get customer support?](##How-to-get-customer-support?)
 
 4. [Data input and output](#Data-input-and-output)
 
