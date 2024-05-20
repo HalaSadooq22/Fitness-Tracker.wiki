@@ -5,7 +5,7 @@
 
 1. [Feathers and functionality](#Feathers-and-functionality)
 
-* [How to login?](##How-to-login?)
+* [How to login?](#How-to-login?)
 
 * [How to sign up?](#How-to-sign-up?)
 
