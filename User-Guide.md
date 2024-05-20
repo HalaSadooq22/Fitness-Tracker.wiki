@@ -6,14 +6,23 @@
 1. [Feathers and functionality](#Feathers-and-functionality)
 
 [Introduction](##Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
+
 [Introduction](#Introduction)
 
 1. [Data input and output](#Data-input-and-output)
