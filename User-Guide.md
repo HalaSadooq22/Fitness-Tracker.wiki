@@ -25,17 +25,17 @@
 
 * [How to get customer support?](#How-to-get-customer-support?)
 
-1. [Data input and output](#Data-input-and-output)
+4. [Data input and output](#Data-input-and-output)
 
-1. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 
-1. [Tips and best practices](#Tips-and-best-practices)
+6. [Tips and best practices](#Tips-and-best-practices)
 
-1. [User permissions and security](#User-permissions-and-security)
+7. [User permissions and security](#User-permissions-and-security)
 
-1. [Support and contact information](#Support-and-contact-information)
+8. [Support and contact information](#Support-and-contact-information)
 
-1. [Glossary](#Glossary)
+9. [Glossary](#Glossary)
 
 # Introduction 
 ## Overview of the software
